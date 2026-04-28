@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Umiyaji Farshan | Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <div class="brand">
+                <img class="site-logo" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23ff4757'/%3E%3Cpath d='M20 36 L28 24 L36 34 L44 20' stroke='%23ffffff' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" alt="Deep Food Express logo">
+                <div>
+                    <h1>Shree Umiyaji Farshan</h1>
+                    <p>Browse the menu and add items to your cart.</p>
+                </div>
+            </div>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="order.html">Online Order</a>
+                <a href="signup.html">Sign Up</a>
+                <a href="login.html">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <h2>Menu</h2>
+            <p>Choose your favorites and add them to the cart. Your cart is saved for checkout.</p>
+        </section>
+
+        </section>
+
+        <section id="menu-items" class="menu-grid">
+            <article class="food-card">
+                <img src="https://via.placeholder.com/320x200?text=Margherita+Pizza" alt="Margherita Pizza">
+                <div class="food-info">
+                    <h3>Margherita Pizza</h3>
+                    <p>Classic cheese pizza with fresh basil.</p>
+                    <div class="food-actions">
+                        <span>₹299</span>
+                        <button onclick="addToCart('Margherita Pizza', 299)">Add</button>
+                    </div>
+                </div>
+            </article>
+            <article class="food-card">
+                <img src="https://via.placeholder.com/320x200?text=Farmhouse+Pizza" alt="Farmhouse Pizza">
+                <div class="food-info">
+                    <h3>Farmhouse Pizza</h3>
+                    <p>Pepper, olives, onion, and mushrooms.</p>
+                    <div class="food-actions">
+                        <span>₹399</span>
+                        <button onclick="addToCart('Farmhouse Pizza', 399)">Add</button>
+                    </div>
+                </div>
+            </article>
+            <article class="food-card">
+                <img src="https://via.placeholder.com/320x200?text=Coke" alt="Coke">
+                <div class="food-info">
+                    <h3>Coke</h3>
+                    <p>Chilled soft drink to complete your meal.</p>
+                    <div class="food-actions">
+                        <span>₹60</span>
+                        <button onclick="addToCart('Coke', 60)">Add</button>
+                    </div>
+                </div>
+            </article>
+            <article class="food-card">
+                <img src="https://via.placeholder.com/320x200?text=Veg+Burger" alt="Veg Burger">
+                <div class="food-info">
+                    <h3>Veg Burger</h3>
+                    <p>Juicy patty with fresh lettuce and sauce.</p>
+                    <div class="food-actions">
+                        <span>₹149</span>
+                        <button onclick="addToCart('Veg Burger', 149)">Add</button>
+                    </div>
+                </div>
+            </article>
+            <article class="food-card">
+                <img src="https://via.placeholder.com/320x200?text=French+Fries" alt="French Fries">
+                <div class="food-info">
+                    <h3>French Fries</h3>
+                    <p>Crispy golden fries with seasoning.</p>
+                    <div class="food-actions">
+                        <span>₹99</span>
+                        <button onclick="addToCart('French Fries', 99)">Add</button>
+                    </div>
+                </div>
+            </article>
+            <article class="food-card">
+                <img src="https://via.placeholder.com/320x200?text=Pasta" alt="Pasta">
+                <div class="food-info">
+                    <h3>Pasta</h3>
+                    <p>Rich tomato sauce with creamy cheese.</p>
+                    <div class="food-actions">
+                        <span>₹259</span>
+                        <button onclick="addToCart('Pasta', 259)">Add</button>
+                    </div>
+                </div>
+            </article>
+            <article class="food-card">
+                <img src="https://via.placeholder.com/320x200?text=Salad" alt="Fresh Salad">
+                <div class="food-info">
+                    <h3>Fresh Salad</h3>
+                    <p>Healthy bowl with greens, tomato, and dressing.</p>
+                    <div class="food-actions">
+                        <span>₹119</span>
+                        <button onclick="addToCart('Fresh Salad', 119)">Add</button>
+                    </div>
+                </div>
+            </article>
+            <article class="food-card">
+                <img src="https://via.placeholder.com/320x200?text=Ice+Cream" alt="Ice Cream">
+                <div class="food-info">
+                    <h3>Ice Cream</h3>
+                    <p>Cool dessert with creamy vanilla flavor.</p>
+                    <div class="food-actions">
+                        <span>₹89</span>
+                        <button onclick="addToCart('Ice Cream', 89)">Add</button>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <div class="page-actions">
+            <a class="hero-btn" href="order.html">Go to Order</a>
+            <p id="status-message" class="message"></p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

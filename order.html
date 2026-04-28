@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Umiyaji Farshan | Online Order</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <div class="brand">
+                <img class="site-logo" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23ff4757'/%3E%3Cpath d='M20 36 L28 24 L36 34 L44 20' stroke='%23ffffff' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" alt="Shree Umiyaji Farshan logo">
+                <div>
+                    <h1>Shree Umiyaji Farshan</h1>
+                    <p>Complete your online order and choose delivery or pickup.</p>
+                </div>
+            </div>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="order.html">Online Order</a>
+                <a href="signup.html">Sign Up</a>
+                <a href="login.html">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="order-hero">
+            <div class="order-hero-text">
+                <h2>Online Order</h2>
+                <p>Select delivery or pickup, review your cart, and generate your bill.</p>
+                <p>Order your food online and get it delivered fresh or pick it up on your schedule.</p>
+            </div>
+            <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1200&q=80" alt="Online food order image">
+        </section>
+
+        <section class="bill-section">
+            <div class="order-type">
+                <label><input type="radio" name="deliveryType" value="Delivery" onchange="updateOrderType(this.value)"> Delivery</label>
+                <label><input type="radio" name="deliveryType" value="Pickup" onchange="updateOrderType(this.value)"> Pickup</label>
+            </div>
+            <div class="order-summary">Selected option: <span id="order-type-label">Delivery</span></div>
+
+            <div id="cart-items"></div>
+            <hr>
+            <div class="total">Total: ₹<span id="total-price">0</span></div>
+            <div class="order-actions">
+                <button class="pay-btn" onclick="submitOrder()">Place Order</button>
+            </div>
+
+            <div id="qr-container" style="display:none;">
+                <h3>Scan to Pay</h3>
+                <img id="qr-code" src="" alt="Payment QR">
+                <p>Please pay the exact amount</p>
+            </div>
+            <p id="order-message" class="message"></p>
+            
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
